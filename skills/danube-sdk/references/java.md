@@ -1,12 +1,12 @@
 # Java SDK (`danube-client`)
 
-Java 21+, virtual threads, and reactive `Flow.Publisher` API. Core messaging, Schema Registry, Key-Shared, TLS/mTLS, and JWT support. Agent RPC wrappers (`extend_lease`, `report_progress`, `cancel_task_tree`, `request_reply`) are Rust-only in v0.17.
+Java 21+, virtual threads, and reactive `Flow.Publisher` API. Core messaging, Schema Registry, Key-Shared, TLS/mTLS, and JWT support. Agent primitives: `extendLease`, `reportProgress`, `cancelTaskTree` (consumer) and `requestReply` (client). Requires Danube 0.22+ with `danube-client` 0.7.0+.
 
 ## Install
 
 ```groovy
 // Gradle
-implementation 'com.danube-messaging:danube-client:0.4.0'
+implementation 'com.danube-messaging:danube-client:0.7.0'
 ```
 
 ```xml
@@ -14,7 +14,7 @@ implementation 'com.danube-messaging:danube-client:0.4.0'
 <dependency>
     <groupId>com.danube-messaging</groupId>
     <artifactId>danube-client</artifactId>
-    <version>0.4.0</version>
+    <version>0.7.0</version>
 </dependency>
 ```
 

@@ -1,6 +1,6 @@
 # Go SDK (`danube-go`)
 
-Core messaging, Schema Registry, Key-Shared, TLS/mTLS, and JWT support. Agent RPC wrappers (`extend_lease`, `report_progress`, `cancel_task_tree`, `request_reply`) are Rust-only in v0.17.
+Core messaging, Schema Registry, Key-Shared, TLS/mTLS, and JWT support. Agent primitives: `ExtendLease`, `ReportProgress`, `CancelTaskTree` (consumer) and `RequestReply` (client). Requires Danube 0.22+ with `danube-go` v0.9.0+.
 
 ## Install
 

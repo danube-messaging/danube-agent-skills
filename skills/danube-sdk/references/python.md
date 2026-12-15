@@ -1,6 +1,6 @@
 # Python SDK (`danube-client`)
 
-Async client built on `asyncio` and `grpc.aio`. Core messaging, Schema Registry, Key-Shared, TLS/mTLS, and JWT support. Agent RPC wrappers (`extend_lease`, `report_progress`, `cancel_task_tree`, `request_reply`) are Rust-only in v0.17.
+Async client built on `asyncio` and `grpc.aio`. Core messaging, Schema Registry, Key-Shared, TLS/mTLS, and JWT support. Agent primitives: `extend_lease`, `report_progress`, `cancel_task_tree` (consumer) and `request_reply` (client). Requires Danube 0.22+ with `danube-client` 0.7.0+.
 
 ## Install
 

@@ -50,7 +50,7 @@ danube produce /default/orders -f ./order.json --schema-subject orders-value --s
 danube produce /default/orders -f ./order.json --schema-subject orders-value --schema-min-version 2
 
 # Register schema from file on the fly and publish
-danube produce /default/orders -m '{"id":1}' --schema-file ./schema.json --schema-type json-schema
+danube produce /default/orders -m '{"id":1}' --schema-file ./schema.json --schema-type json_schema
 ```
 
 Flags:
@@ -58,7 +58,7 @@ Flags:
 - `-c, --count <N>` (default `1`), `-i, --interval <MS>` (min `10`, default `500`), `-n, --producer-name <NAME>`
 - `-k, --key <KEY>`, `-a, --attr <K:V,...>`
 - `-p, --partitions <N>`, `-r, --reliable` (auto-creation only)
-- `--schema-subject`, `--schema-version`, `--schema-min-version`, `--schema-file`, `--schema-type` (`bytes` | `string` | `number` | `json-schema` | `avro` | `protobuf`)
+- `--schema-subject`, `--schema-version`, `--schema-min-version`, `--schema-file`, `--schema-type` (`bytes` | `string` | `number` | `json_schema` | `avro`). Versions start at 1. For an Avro subject, `-m` takes JSON and `produce` encodes it as an Avro datum. A producer never binds the topic to its subject: bind it with `danube topic schema configure` (MCP `configure_topic_schema`)
 
 ## Consuming messages (`danube consume`)
 

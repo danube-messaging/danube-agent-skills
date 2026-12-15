@@ -74,7 +74,7 @@ while let Some(msg) = stream.recv().await {
 consumer.close().await;
 ```
 
-## Agent coordination primitives (Rust-only in v0.17)
+## Agent coordination primitives
 
 ```rust
 use std::collections::HashMap;
